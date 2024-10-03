@@ -7,3 +7,17 @@ Tequila and Microsoft may not allow authentication requests from foreign applica
 
 ## Lack of coherence between the Figma and the coded UI 
 As the project evolves, the team needs to clearly define any modification made from the design planned initially, review it with other team members and modify the Figma in accordance to the new design. A protocol needs to be put in place, otherwise the project could suffer a global lack of coherence.
+
+## NoSQL Database issues
+To model relationships between Users and Associations, a typical representation would be using join tables in an SQL database. However, Firebase Firestore doesn't natively support this, so another solution must be found. Two main factors need to be considered before implementations; performance vs [SSOT](https://en.wikipedia.org/wiki/Single_source_of_truth).
+
+### Performance
+The approach that would have the best performance is the following:
+- Users have a `users/{userId}/followingAssociations/` collection containing documents about each association they follow.
+- Associations have a `associations/{associationId}/followers/` collection containing documents about each of their followers.
+The downside to this approach is that the database has several sources of truth, that may conflict if write requests are not correctly sent.
+
+### Single source of truth
+In order to keep a single source of truth, the following database architecture is suitable:
+- There exists a `followings/${followingId}` collection that contains documents with the `userId` and the `associationId` of the follow relationship.
+While this prevents data-duplication, querying the collection will become slower and slower as new follow relationships are created. A hybrid approach may be needed for the project.
