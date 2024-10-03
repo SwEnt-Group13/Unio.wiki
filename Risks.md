@@ -5,7 +5,7 @@ Building an authentication system allowing EPFL-only users will come with severa
 
 Tequila and Microsoft may not allow authentication requests from foreign applications. This leads to using Google, but doing that would prevent accessing metadata about the profile (e.g. joined associations etc.). However the metadata can still be manually fetched from `search-api.epfl.ch/api/ldap`.
 
-Using Google also adds an additional layer of verification to the account creation, to prevent signing up using Google with a non-`epfl.ch` email. Using Firebase Cloud Functions to create accounts may be a solution to that issue.
+Using Google also adds an additional layer of verification to the account creation, to prevent signing up with a non-`epfl.ch` email. Using Firebase Cloud Functions to create accounts may be a solution to that issue.
 
 ## Lack of coherence between the Figma and the coded UI 
 As the project evolves, the team needs to clearly define any modification made from the design planned initially, review it with other team members and modify the Figma in accordance to the new design. A protocol needs to be put in place, otherwise the project could suffer a global lack of coherence.
