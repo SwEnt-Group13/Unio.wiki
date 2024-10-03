@@ -15,9 +15,11 @@ To model relationships between Users and Associations, a typical representation 
 The approach that would have the best performance is the following:
 - Users have a `users/{userId}/followingAssociations/` collection containing documents about each association they follow.
 - Associations have a `associations/{associationId}/followers/` collection containing documents about each of their followers.
+
 The downside to this approach is that the database has several sources of truth, that may conflict if write requests are not correctly sent.
 
 ### Single source of truth
 In order to keep a single source of truth, the following database architecture is suitable:
 - There exists a `followings/${followingId}` collection that contains documents with the `userId` and the `associationId` of the follow relationship.
+
 While this prevents data-duplication, querying the collection will become slower and slower as new follow relationships are created. A hybrid approach may be needed for the project.
