@@ -27,6 +27,6 @@ In order to keep a single source of truth, the following database architecture i
 While this prevents data-duplication, querying the collection will become slower and slower as new follow relationships are created. A hybrid approach may be needed for the project.
 
 ### Email verification and authentication
-Imagine user A has the email a@gmail.com. Then, the evil user E signs up on Unio, but uses A's email address. He of course cannot verify the email address, but the account is still created. And if A then tries to create an account with his own email address, it will fail because an account with that email already exists. Furthermore, A cannot login because he doesn't have the password E used.
+Imagine user A has the email a@gmail.com. Then, the evil user E signs up on Unio, but uses A's email address. E of course cannot verify the email address, but the account is still created. If A then tries to create an account with his own email address, it will fail because an account with that email already exists. Furthermore, A cannot login into his own account because he doesn't have the password E used.
 
-This is a potential risk, and one solution to this would be to add a "reset password" button that sends a password reset link by email.
+This is a potential risk, and one solution to this would be to add a "reset password" button that sends a password reset link by email, so that A could regain access to his account. Additionally, unverified accounts could be deleted after a certain period of time, but that requires server-side computation.
