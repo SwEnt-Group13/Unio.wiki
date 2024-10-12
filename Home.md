@@ -6,5 +6,5 @@ Welcome to the unio wiki!
 
 ## Individual retrospectives
 
-- Zafar:
+- Zafar Isadjanov:
 [Link](https://docs.google.com/spreadsheets/d/1w6KDx05j2RGMbz_RlZct5wYumh5ISSOmrr6xtWEjZ3s/edit?usp=sharing)
