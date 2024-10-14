@@ -4,6 +4,8 @@ Welcome to the unio wiki!
 
 ## Standup meeting retrospective:
 
+[Link](https://docs.google.com/spreadsheets/d/1obL6sy4B4r0YJRiWZHdAjs0WXnazqf8_A939pWYE9d4/edit?usp=sharing)
+
 ## Individual retrospectives
 
 - Romain Hirschi : [Link](https://docs.google.com/spreadsheets/d/1n3JiMZ8v4kIvGbs4YQsZ_wEy25M__B63/edit?usp=drive_link&ouid=101317644997491059081&rtpof=true&sd=true)
