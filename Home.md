@@ -4,7 +4,7 @@ Welcome to the unio wiki!
 
 ## Standup meeting retrospective:
 
-[Link](https://docs.google.com/spreadsheets/d/1obL6sy4B4r0YJRiWZHdAjs0WXnazqf8_A939pWYE9d4/edit?usp=sharing)
+[Unio Team Retrospective](https://docs.google.com/spreadsheets/d/1obL6sy4B4r0YJRiWZHdAjs0WXnazqf8_A939pWYE9d4/edit?usp=sharing)
 
 ## Individual retrospectives
 
