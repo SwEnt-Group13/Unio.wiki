@@ -6,7 +6,7 @@ Welcome to the unio wiki!
 
 ## Individual retrospectives
 
-- Romain Hirschi :
+- Romain Hirschi : [Link](https://docs.google.com/spreadsheets/d/1n3JiMZ8v4kIvGbs4YQsZ_wEy25M__B63/edit?usp=drive_link&ouid=101317644997491059081&rtpof=true&sd=true)
  
 
 - Zafar Isadjanov:
