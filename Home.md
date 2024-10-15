@@ -2,9 +2,13 @@ Welcome to the unio wiki!
 
 [Here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio) is the Figma link of the project.
 
-## Standup meeting retrospective:
+## Team retrospective:
 
 [Unio Team Retrospective](https://docs.google.com/spreadsheets/d/1obL6sy4B4r0YJRiWZHdAjs0WXnazqf8_A939pWYE9d4/edit?usp=sharing)
+
+## Standup meeting retrospective:
+
+
 
 ## Individual retrospectives
 
