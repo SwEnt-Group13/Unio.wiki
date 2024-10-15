@@ -8,7 +8,7 @@ Welcome to the unio wiki!
 
 ## Standup meeting retrospective:
 
-
+[Standup meeting retrospective](https://docs.google.com/spreadsheets/d/1J3z48DsUE5ZyuawLtJUnAp48UBXvAzrI/edit?usp=sharing&ouid=112440791709146722467&rtpof=true&sd=true)
 
 ## Individual retrospectives
 
