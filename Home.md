@@ -2,6 +2,8 @@ Welcome to the unio wiki!
 
 [Here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio) is the Figma link of the project.
 
+You can also find the Architecture Diagram of the project [here](https://drive.google.com/file/d/1p5_6YuNrdwIpxhbPucWbW3iDByMj8vb3/view?usp=drive_link)
+
 ## Team retrospective:
 
 [Unio Team Retrospective](https://docs.google.com/spreadsheets/d/19RsL4zfCAiGwtkgzOzqwl999yIrR7InB/edit?usp=drive_link&ouid=118301308126677427807&rtpof=true&sd=true)
