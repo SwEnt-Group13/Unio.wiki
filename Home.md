@@ -1,6 +1,6 @@
 Welcome to the unio wiki!
 
-[Here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio) is the Figma link of the project.
+[Here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio) is the Figma link of the project. It M1 milestone can be found [here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio?version-id=6848316857&node-id=0-1&node-type=canvas&t=9LVJdPAuxPsAL4ZT-0)
 
 You can also find the Architecture Diagram of the project [here](https://drive.google.com/file/d/1p5_6YuNrdwIpxhbPucWbW3iDByMj8vb3/view?usp=drive_link)
 
