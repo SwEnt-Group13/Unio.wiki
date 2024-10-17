@@ -16,6 +16,7 @@ You can also find the Architecture Diagram of the project [here](https://drive.g
 
 - Romain Hirschi : [Link](https://docs.google.com/spreadsheets/d/1n3JiMZ8v4kIvGbs4YQsZ_wEy25M__B63/edit?usp=drive_link&ouid=101317644997491059081&rtpof=true&sd=true)
  
-
 - Zafar Isadjanov:
 [Link](https://docs.google.com/spreadsheets/d/1w6KDx05j2RGMbz_RlZct5wYumh5ISSOmrr6xtWEjZ3s/edit?usp=sharing)
+
+- Oskar Zanota: [Link](https://docs.google.com/spreadsheets/d/1XUUQ-VsLg2ewGg0fGlfp62bvkB96q-kJBqhiR7exmdU/)
