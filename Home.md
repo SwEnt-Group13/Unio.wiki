@@ -23,3 +23,6 @@ You can also find the Architecture Diagram of the project [here](https://drive.g
 
 - Arnaud Rajon:
 [Link](https://docs.google.com/spreadsheets/d/1J-x-LNwSIljslRmz5kgqBRabJeJYtQdUoOyRR5SWRH4/edit?usp=sharing)
+
+- Eddy Rashed:
+[Link](https://docs.google.com/spreadsheets/d/1XomkeiVkiK5LzBCrj7Xe28Vw2TXq6zdrSYQj03Oq3O0/edit?usp=sharing)
