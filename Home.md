@@ -20,3 +20,6 @@ You can also find the Architecture Diagram of the project [here](https://drive.g
 [Link](https://docs.google.com/spreadsheets/d/1w6KDx05j2RGMbz_RlZct5wYumh5ISSOmrr6xtWEjZ3s/edit?usp=sharing)
 
 - Oskar Zanota: [Link](https://docs.google.com/spreadsheets/d/1XUUQ-VsLg2ewGg0fGlfp62bvkB96q-kJBqhiR7exmdU/)
+
+- Arnaud Rajon:
+[Link](https://docs.google.com/spreadsheets/d/1J-x-LNwSIljslRmz5kgqBRabJeJYtQdUoOyRR5SWRH4/edit?usp=sharing)
