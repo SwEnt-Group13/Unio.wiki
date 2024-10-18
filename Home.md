@@ -29,3 +29,6 @@ You can also find the Architecture Diagram of the project [here](https://drive.g
 
 - Alexei Thornber:
 [Link](https://docs.google.com/spreadsheets/d/1l2VUiWJSXyuex0SAlzox8ukTR2rCh77KJXWd4ixHTvk/edit?usp=sharing)
+
+- Aurélien Domenget:
+[Link](https://docs.google.com/spreadsheets/d/18ylGyBfLTgFk_gHkFV1bISXQTJlvIoCfGUn1i1EeULM/edit?usp=sharing)
