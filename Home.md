@@ -26,3 +26,6 @@ You can also find the Architecture Diagram of the project [here](https://drive.g
 
 - Eddy Rashed:
 [Link](https://docs.google.com/spreadsheets/d/1XomkeiVkiK5LzBCrj7Xe28Vw2TXq6zdrSYQj03Oq3O0/edit?usp=sharing)
+
+- Alexei Thornber:
+[Link](https://docs.google.com/spreadsheets/d/1l2VUiWJSXyuex0SAlzox8ukTR2rCh77KJXWd4ixHTvk/edit?usp=sharing)
