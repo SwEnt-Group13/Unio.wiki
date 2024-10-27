@@ -28,7 +28,6 @@
 
 ### Offline mode:
 * As a user, I want to still be able to browse through associations and events, so that I can still have access to the app when I don't have internet access.
-(Not yet worth it / late addition) 
 * As a user, I want to upload pictures while offline, so that they can later be automatically uploaded when I gain back internet access.
 
 ### Map: 
