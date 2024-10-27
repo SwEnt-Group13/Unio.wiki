@@ -82,7 +82,6 @@
 ### Epic 4: Association and Event Management
 
 * As an association committee member, I want to register and manage an association account, so that I can display/update our profile and information, post upcoming events.
-* As an association, we want to post job and role offers in our organization, so that we can easily recruit students.
 * As an association, we want to create and post new events with all relevant details (description, date and time, location), so that students are easily informed about what we organize.
 * As an association, we want to see the list of students who choose to attend (or at least the number of people), so that we can estimate the number of participants and adjust plans accordingly.
 
@@ -107,6 +106,7 @@
 
 ### Epic 9: Association Recruitment
 
+* As an association, we want to post job and role offers in our organization, so that we can easily recruit students.
 * As a student, I want to see all job offers from associations, so that I can decide if I want to have a role in an association and consider all job offers.
 * As a student, I want to be able to apply to an association position, so that I can potentially officially join one and work for them if they select me.
 
