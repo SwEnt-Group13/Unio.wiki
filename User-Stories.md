@@ -48,7 +48,7 @@
 
 ### Student recruitment:
 * As an association, we want to post job and role offers in my organization, so that we can easily recruit students.
-* As an association, we want to contact all job applicants, so that I can discuss with the student that wants to join us and find the best fit for us.
+* ~~As an association, we want to contact all job applicants, so that I can discuss with the student that wants to join us and find the best fit for us.~~
 
 ### Event management:
 * As an association, we want to create and post new events with all relevant details (description, date and time, location), so that students are easily informed about what we organize.
