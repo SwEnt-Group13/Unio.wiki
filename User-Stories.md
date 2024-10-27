@@ -1,7 +1,11 @@
 # Users
 ### Sign-up/login (à discuter):
 * As a user, I want to sign-up and log into the app, so that I can access my personalized feed of associations and events
-* As a student, I want to log in using my EPFL credentials, so that I can verify my identity as a university member and have access to EPFL associations/events
+* ~~As a student, I want to log in using my EPFL credentials, so that I can verify my identity as a university member and have access to EPFL associations/events~~
+
+### Profile page
+* As a user, I want to have a profile page where I can add links to my social media accounts, so that I can share my online presence with others.
+* As a user, I want to be able to view other people's profile pages, so that I can learn more about them and connect through their shared social links.
 
 ### Discovery page (associations):
 * As a student, I want to browse and explore various associations on campus, so that i can find one I would be interested in 
