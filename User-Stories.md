@@ -78,7 +78,7 @@
 * As a student, I want to be able to view the location of the event on a map on its information screen, so that I can easily find where it is happening.
 * As a student, I want to save my interest in an event, so that I can receive reminders and notifications when the event is coming up.
 
-### Epic 4: Event and Experience Sharing
+### Epic 4: Event Picture Sharing
 
 * As a participant in an event, I want to upload my pictures after an event, so that I can share my experience with all attendants/the community.
 * As a follower, I want to see shared pictures about events, so that I can see the atmosphere of the event and learn about other experiences after having participated or if I want to participate in the future.
