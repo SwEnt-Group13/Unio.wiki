@@ -20,7 +20,7 @@
 * As a student, I want to search for events by category, keyword, dates,... so that I can find one that can fit into my schedule and is more relevant to me.
 * As a student, I want to see a personalized feed of the upcoming events of associations I follow, so that I can easily be updated about all of their activities.
 * As a student, I want to be able to view the location of the event on a map on its information screen, so that I can easily find where it is happening. (location of the single event)
-* As a student, I want to save my interest in an event, so that I can receive reminders and notifications when the event is coming up. (notification bell?)
+* As a student, I want to save my interest in an event, so that I can receive reminders and notifications when the event is coming up.
 
 ### Event page :
 * As a participant in an event, I want to upload my pictures after an event, so that I can share my experience with all attendants / the community.
