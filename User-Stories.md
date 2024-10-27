@@ -1,5 +1,5 @@
 # Users
-### Sign-up/login (à discuter):
+### Sign-up/login :
 * As a user, I want to sign-up and log into the app, so that I can access my personalized feed of associations and events
 * ~~As a student, I want to log in using my EPFL credentials, so that I can verify my identity as a university member and have access to EPFL associations/events~~
 
@@ -8,13 +8,13 @@
 * As a user, I want to be able to view other people's profile pages, so that I can learn more about them and connect through their shared social links.
 
 ### Discovery page (associations):
-* As a student, I want to browse and explore various associations on campus, so that i can find one I would be interested in 
+* As a student, I want to browse and explore various associations on campus, so that I can find one I would be interested in 
 * As a student, I want to search for associations by category, keyword,... so that I can find one that’s more relevant to my interests.
 * As a student, I want to view all detailed information about an association, so that I can learn about them and perhaps follow or join them.
 * As a student, I want to follow my favorite associations, so that I can stay informed about their upcoming events.
 
 ### Home page (events):
-* As a student, I want to view upcoming events, so that i can find information on them and register if needed (info screen when we click on an event, with potentially a possibility of registering to it, or just a link to send the user on the existing register page of the event)
+* As a student, I want to view upcoming events, so that I can find information on them and register if needed (info screen when we click on an event, with potentially a possibility of registering to it, or just a link to send the user on the existing register page of the event)
 * As a student, I want to search for events by category, keyword, dates,... so that I can find one that can fit into my schedule and is more relevant to me.
 * As a student, I want to see a personalized feed of the upcoming events of associations I follow, so that I can easily be updated about all of their activities.
 * As a student, I want to be able to view the location of the event on a map on its information screen, so that I can easily find where it is happening. (location of the single event)
