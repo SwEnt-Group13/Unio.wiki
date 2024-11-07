@@ -51,7 +51,7 @@ This is your local emulator running on your computer ⭐.
 
 If you reached this step, this means that everything is working fine and the test should pass 🤞. If you have any problems during this process, you can contact @AlouchLaBouche or @oskar-codes or check out the official [documentation](https://firebase.google.com/docs/emulator-suite/connect_and_prototype). 
 
-### To go further
+## To go further
 If you're wondering, how the tests are linked to the mocked Firebase database. It is done in the setup of `EndToEndTest.kt` found in the authentication package in the UI tests.
 
 The line `Firebase.firestore.useEmulator("10.0.2.2", 8080)` links the `Firebase.firestore` object to the locally run emulator instead of the production one. All subsequent requests go through the emulated one. The IP address `"10.0.2.2"` is a special IP for the emulated Android device that redirects to the correct process on your computer (the emulated Firebase). This is why these tests do not pass if ran on a external phone, as the IP address means nothing to it.
