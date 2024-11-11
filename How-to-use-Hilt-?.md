@@ -42,3 +42,6 @@ To indicate that an attribute needs to be injected by Hilt, the "@Inject" annont
 
 
 ### View-models
+
+
+_Let me cook the next part_
