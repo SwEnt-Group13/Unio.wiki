@@ -10,8 +10,15 @@ A dependency refers to instance of classes that are needs by another class to wo
 Dependency Injection describe how dependency are given to classes. This mechanism can be done manually (what was done at the beginning of the project) or can be managed automatically by a library like Hilt. 
 
 ## Where is Hilt useful ?
-As said before, Hilt is used for DI. This means it can be used in any classes that have dependency (i.e that needs some objects when constructed). In our case, the main use of Hilt (for now) is to help building View-models by injecting their repository given in the constructor. It can also inject dependencies used in repositories and other "model" classes. We will see below how to implement it concretely.<br>
-It can theorically be useful in "object" element to inject attributes too but I did not test this behavior yet. I don't think this will be useful in the upcoming weeks, but your are warned just in case.<br>
+As said before, Hilt is used for DI. This means it can be used in any classes that have dependency (i.e that needs some objects when constructed or given as an attribute). In our case, the main use of Hilt (for now) is to help building View-models by injecting their repository given in the constructor. It can also inject dependencies used in repositories and other "model" classes. We will see below how to implement it concretely.<br>
+It can theorically be useful in "object" element to inject attributes too but I did not test this behavior yet. I don't think this will be useful in the upcoming weeks, but you are warned just in case.<br>
 
+Remember that DI cannot be used in function, like Composable component.
 
-_Cooking the next part_
+## How to use it ?
+Hilt works a lot with annontations. These ones can be found [here] (https://developer.android.com/static/images/training/dependency-injection/hilt-cheatsheet.png). Before diving into the implementation, let's have a look at the setup to make Hilt works in our application.
+### Setup
+
+### Basics
+The first one is the "@Inject". It is used to 
+### View-models
