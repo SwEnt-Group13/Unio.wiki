@@ -12,3 +12,6 @@ Dependency Injection describe how dependency are given to classes. This mechanis
 ## Where is Hilt useful ?
 As said before, Hilt is used for DI. This means it can be used in any classes that have dependency (i.e that needs some objects when constructed). In our case, the main use of Hilt (for now) is to help building View-models by injecting their repository given in the constructor. It can also inject dependencies used in repositories and other "model" classes. We will see below how to implement it concretely.<br>
 It can theorically be useful in "object" element to inject attributes too but I did not test this behavior yet. I don't think this will be useful in the upcoming weeks, but your are warned just in case.<br>
+
+
+_Cooking the next part_
