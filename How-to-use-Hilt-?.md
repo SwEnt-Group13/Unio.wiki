@@ -18,7 +18,27 @@ Remember that DI cannot be used in function, like Composable component.
 ## How to use it ?
 Hilt works a lot with annontations. These ones can be found [here](https://developer.android.com/static/images/training/dependency-injection/hilt-cheatsheet.png). Before diving into the implementation, let's have a look at the setup to make Hilt works in our application.
 ### Setup
-First, you have to add the dependencies to "build.gradle.kts". You check it directly into the project, or you can read the [documentation](https://developer.android.com/training/dependency-injection/hilt-android).
+First, you have to add the dependencies to "build.gradle.kts". You check it directly into the project, or you can read the [documentation](https://developer.android.com/training/dependency-injection/hilt-android).<br>
+Then, you will need an "Application" class. With Jetpack compose only, this is not mandatory, that's why I needed to add one into our "MainActivity" file.
+<br><br>
+`@HiltAndroidApp class UnioApplication : Application()`
+<br><br>
+
+As you can see, I had to annotate this class with `@HiltAndroidApp`.
+Then, you have have to define an "EntryPoint". This indicates that DI can be done inside this container.
+<br><br>
+`@AndroidEntryPoint`<br>
+`class MainActivity : ComponentActivity() {`<br>
+`    //... Some code here`<br>
+`}`
+<br><br>
+
+Now, Hilt is setup, we can go into injections.
 ### Basics
-The first one is the "@Inject". It is used to 
+To indicate that an attribute needs to be injected by Hilt, the "@Inject" annontation is needed. Here is an example :
+<br><br>
+`@Inject lateinit var imageRepository: ImageRepositoryFirebaseStorage`
+<br><br>
+
+
 ### View-models
