@@ -16,9 +16,9 @@ It can theorically be useful in "object" element to inject attributes too but I 
 Remember that DI cannot be used in function, like Composable component.
 
 ## How to use it ?
-Hilt works a lot with annontations. These ones can be found [here] (https://developer.android.com/static/images/training/dependency-injection/hilt-cheatsheet.png). Before diving into the implementation, let's have a look at the setup to make Hilt works in our application.
+Hilt works a lot with annontations. These ones can be found [here](https://developer.android.com/static/images/training/dependency-injection/hilt-cheatsheet.png). Before diving into the implementation, let's have a look at the setup to make Hilt works in our application.
 ### Setup
-
+First, you have to add the dependencies to "build.gradle.kts". You check it directly into the project, or you can read the [documentation](https://developer.android.com/training/dependency-injection/hilt-android).
 ### Basics
 The first one is the "@Inject". It is used to 
 ### View-models
