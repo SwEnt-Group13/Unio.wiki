@@ -12,7 +12,7 @@ Thanks to it we can run tests without mocking any Firebase dependencies, all whi
 First of all make sure that you have the correct prerequisites: 
 - `Node` and `npm`. `npm` is a package manager for `Javascript` (just like pip for python) and it's necessary to download the emulators from the Firebase CLI (command line interface). `Node` is the interpreter for `Javascript`. To check if they are already installed you can run : `node -v` `npm -v` to see the version. If it doesn't work look at this [tutorial](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 - Java (you should all have it).
-- The Firebase CLI (command line interface). They can be downloaded [here](https://firebase.google.com/docs/cli#install_the_firebase_cli). To check that it is working, you can run this command : `firebase --version` in a terminal. If it prints the version, everything should be set. To be extra sure you can run `npm -i g firebase-tools` to get the latest version of the CLI (necessary for the new UI).
+- The Firebase CLI (command line interface). They can be downloaded [here](https://firebase.google.com/docs/cli#install_the_firebase_cli) (Note: Every time i've done this, the version was much more stable using `npm` to download the CLI, so I recommend it). To check that it is working, you can run this command : `firebase --version` in a terminal. If it prints the version, everything should be set. To be extra sure you can run `npm -i g firebase-tools` to get the latest version of the CLI (necessary for the new UI).
 
 ### Installation
 Now that you have everything set up, we can start the installation process of the emulator. Just make sure you are in a different branch and have committed your work, so you can always revert if anything goes wrong :).
