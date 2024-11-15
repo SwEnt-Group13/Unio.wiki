@@ -49,8 +49,10 @@ You can make sure everything is running correctly by opening this URL in your we
 
 This is your local emulator running on your computer ⭐.
 
-If you reached this step, this means that everything is working fine and the test should pass 🤞. If you have any problems during this process, you can contact @AlouchLaBouche or @oskar-codes or check out the official [documentation](https://firebase.google.com/docs/emulator-suite/connect_and_prototype). 
+Edit: with the additions of new end-to-end tests that require the emulators to be initialized with mocked data (typically the Search end to end test), you now need to start the emulators with this command: `firebase emulators:start --import=firebase/emulator-data` in the terminal. This will launch the emulators with the data found in the `firebase/emulator-data` directory. When looking at your local emulator UI you should see some mocked associations, events and users already initialized in the Firestore database. Note: please do restart your emulator every time you run your tests, this is to ensure that the DB is initialized with the correct settings, this will be fixed in the future but for now it simulated the behavior of the `exec` function just like the CI does.
 
+If you reached this step, this means that everything is working fine and the test should pass 🤞. If you have any problems during this process, you can contact @AlouchLaBouche or @oskar-codes or check out the official [documentation](https://firebase.google.com/docs/emulator-suite/connect_and_prototype). 
+ 
 ## To go further
 If you're wondering, how the tests are linked to the mocked Firebase database. It is done in the setup of `EndToEndTest.kt` found in the authentication package in the UI tests.
 
