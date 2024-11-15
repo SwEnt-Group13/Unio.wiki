@@ -2,6 +2,8 @@ Welcome to the unio wiki!
 
 [Here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio) is the Figma link of the project. Milestone M1 can be viewed [here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio?version-id=6848316857&node-id=0-1&node-type=canvas&t=9LVJdPAuxPsAL4ZT-0). Milestone M2 can be viewed [here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio?version-id=2150965058839321685&node-id=1-2&node-type=canvas&t=LLUsa3kroFjKW9Ls-0)
 
+Milestone M2 version in Figma can be viewed [here](https://www.figma.com/design/rlvqRyIsbdSyEbXu8Xp7yG/Unio?version-id=2151127906840811033&node-id=0-1&node-type=canvas&viewport=263%2C178%2C0.1&t=B807dWnKxfomBxHS-0)
+
 You can also find the Architecture Diagram of the project [here](https://drive.google.com/file/d/13oo5VEofLxsM7byL9WLMtLU-91sU-oJz/view?usp=sharing)
 
 ## Team retrospective:
