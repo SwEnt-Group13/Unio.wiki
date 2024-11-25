@@ -7,6 +7,8 @@ class MyTest : TearDown() {
 ```
 When extending this class, state is automatically cleaned up between tests. If needed, you can override the `tearDown` method but make sure to call its super-implementation.
 
+Note that this concerns only UI tests. End to end tests should extend the `EndToEndTest` class.
+
 ### Tests using FirestoreReferenceList
 For tests calling `FirestoreReferenceList.requestAll()`, it is crucial to make a static mock of `Firebase.firestore`. Otherwise, the end to end tests will fail because the `.requestAll` acts as a Firebase initialisation, preventing the end to end tests from reinitialising the Firebase instance with the local emulator.
 
