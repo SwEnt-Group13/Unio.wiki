@@ -1,3 +1,5 @@
+Please read carefully the following instructions to consider when writing tests, or code that will be tested. These guidelines emerged after fixing [this](https://github.com/SwEnt-Group13/Unio/issues/208) issue. See also [this](https://github.com/SwEnt-Group13/Unio/pull/209) pull request.
+
 ### TearDown
 All tests should extend the `TearDown` class, like so:
 ```kotlin
